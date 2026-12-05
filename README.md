@@ -214,7 +214,6 @@
 </details>
 
 <details>
-<details>
 <summary><b>Google 캘린더와 어떻게 맞춰지나요?</b></summary>
 <br>
 
