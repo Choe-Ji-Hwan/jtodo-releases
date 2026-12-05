@@ -1,6 +1,33 @@
-# jtodo 달력
+<p align="center">
+  <img src="assets/logo.png" width="180" alt="jtodo 달력 아이콘">
+</p>
 
-**책상 위에 두는 달력.** 할 일·약속·메모가 한 화면에 모이고, 필요할 때만 깨워서 적습니다.
+<h1 align="center">jtodo 달력</h1>
+
+<p align="center">
+  <em>책상 위에 두는 달력. 평소엔 조용히, 필요할 때만 깨워서.</em>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/macOS-14%2B-111111?style=flat-square" alt="macOS 14 이상">
+  <img src="https://img.shields.io/badge/Windows-10%2B-111111?style=flat-square" alt="Windows 10 이상">
+  <img src="https://img.shields.io/github/downloads/Choe-Ji-Hwan/jtodo-releases/total?style=flat-square&color=111111&label=downloads" alt="누적 다운로드">
+</p>
+
+<p align="center">
+  <a href="https://github.com/Choe-Ji-Hwan/jtodo-releases/releases/download/desktop-latest/JtodoCalendar.pkg"><img src="https://img.shields.io/badge/Mac%EC%9A%A9%20%EB%B0%9B%EA%B8%B0-.pkg-111111?style=for-the-badge&logo=apple&logoColor=white" alt="Mac용 받기"></a>
+  <a href="https://github.com/Choe-Ji-Hwan/jtodo-releases/releases/download/desktop-latest/JtodoCalendar.exe"><img src="https://img.shields.io/badge/Windows%EC%9A%A9%20%EB%B0%9B%EA%B8%B0-.exe-111111?style=for-the-badge" alt="Windows용 받기"></a>
+</p>
+
+<p align="center">
+  <strong>할 일 · 약속 · 메모가 한 화면에.</strong><br>
+  <strong>로그인 없이 바로 시작.</strong><br>
+  <sub><a href="#설치-방법">설치 방법</a> &middot; <a href="#처음-사용하기">처음 사용하기</a> &middot; <a href="#주요-기능">주요 기능</a> &middot; <a href="https://jtodo-gray.vercel.app/install">설치 페이지</a></sub>
+</p>
+
+---
+
+웹을 열어 로그인하고, 탭을 넘기고, 목록을 찾지 않아도 됩니다. 일정은 **이미 보이는 자리**에 있습니다.
 
 ## 다운로드
 
