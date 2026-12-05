@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="440" viewBox="0 0 440 440" role="img" aria-label="jtodo 달력">
+<title>jtodo 달력</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f3e61"/><stop offset="1" stop-color="#161f3a"/></linearGradient></defs>
+<rect x="43" y="43" width="354" height="354" rx="86" fill="url(#g)"/>
+<rect x="188" y="75" width="64" height="64" rx="13" fill="#fff"/><rect x="264" y="75" width="64" height="64" rx="13" fill="#fff"/><rect x="264" y="150" width="64" height="64" rx="13" fill="#fff"/><rect x="113" y="226" width="64" height="64" rx="13" fill="#fff"/><rect x="264" y="226" width="64" height="64" rx="13" fill="#fff"/><rect x="113" y="301" width="64" height="64" rx="13" fill="#fff"/><rect x="188" y="301" width="64" height="64" rx="13" fill="#fff"/><rect x="264" y="301" width="64" height="64" rx="13" fill="#fff"/>
+<path d="M200,181 L214,195 L240,169" fill="none" stroke="#fff" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.png" width="180" alt="jtodo 달력 아이콘">
+  <img src="assets/logo.svg" width="180" alt="jtodo 달력 아이콘">
 </p>
 
 <h1 align="center">jtodo 달력</h1>
@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/calendar-light.png" width="880" alt="jtodo 달력의 월간 화면: 일정, D-day, 오늘 할 일, 메모">
+  <img src="assets/calendar-light.svg" width="880" alt="jtodo 달력의 월간 화면: 일정, D-day, 오늘 할 일, 메모">
 </p>
 
 <p align="center">
@@ -101,7 +101,7 @@
 매일 하는 일을 체크하고 기록을 쌓는 화면입니다. 로그인해야 쓸 수 있고, 인터넷 연결이 필요합니다.
 
 <p align="center">
-  <img src="assets/daily-check.png" width="880" alt="데일리 체크 화면: 요약 숫자, 한 주 날짜, 항목별 연속 기록과 달성률">
+  <img src="assets/daily-check.svg" width="880" alt="데일리 체크 화면: 요약 숫자, 한 주 날짜, 항목별 연속 기록과 달성률">
 </p>
 
 ### 체크하는 법
@@ -131,16 +131,16 @@
 ### 다가오는 일정
 
 <p align="center">
-  <img src="assets/upcoming-dark.png" width="880" alt="날짜별로 정리된 다가오는 일정 목록">
+  <img src="assets/upcoming-dark.svg" width="880" alt="날짜별로 정리된 다가오는 일정 목록">
 </p>
 
 ### 어두운 테마
 
 <p align="center">
-  <img src="assets/calendar-dark.png" width="880" alt="어두운 배경의 jtodo 달력">
+  <img src="assets/calendar-dark.svg" width="880" alt="어두운 배경의 jtodo 달력">
 </p>
 
-<p align="center"><sub>화면은 Windows 버전이며, 일정은 예시입니다.</sub></p>
+<p align="center"><sub>그림은 Windows 버전 화면을 다시 그린 것이며, 일정은 예시입니다.</sub></p>
 
 ## 이전 버전
 

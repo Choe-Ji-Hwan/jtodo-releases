@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="660" viewBox="0 0 960 660" role="img" aria-label="jtodo 달력 — 다가오는 일정 (다크)">
+<title>jtodo 달력 — 다가오는 일정 (다크)</title>
+<defs><clipPath id="win"><rect x="0.5" y="0.5" width="959" height="659" rx="14"/></clipPath><filter id="fab" x="-30%" y="-40%" width="160%" height="200%"><feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="rgba(0,0,0,0.45)"/></filter><filter id="lift" x="-20%" y="-30%" width="140%" height="170%"><feDropShadow dx="0" dy="1" stdDeviation="1.2" flood-color="rgba(0,0,0,0.3)"/></filter></defs>
+<g font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Segoe UI', sans-serif" clip-path="url(#win)">
+<rect width="960" height="660" fill="#161e35"/>
+<path d="M34,26 L27.5,33 L34,40" fill="none" stroke="#f2f6f8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="55" y="42.5" font-size="26" font-weight="800" fill="#f2f6f8" letter-spacing="-0.5">2026.12</text>
+<path d="M182,26 L188.5,33 L182,40" fill="none" stroke="#f2f6f8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="208" y="17.5" width="43" height="30.5" rx="8" fill="#161e35" stroke="#454b5d" stroke-width="1"/>
+<text x="229.5" y="37.5" font-size="13.5" font-weight="600" fill="#f2f6f8" text-anchor="middle">오늘</text>
+<rect x="258.5" y="16.5" width="237" height="33" rx="10" fill="#262e43"/>
+<text x="285" y="37.5" font-size="13.5" font-weight="500" fill="#d5dfe5" text-anchor="middle">달력</text>
+<rect x="310" y="19.5" width="95" height="27.5" rx="8" fill="#1d2a33" filter="url(#lift)"/>
+<text x="357.5" y="37.5" font-size="13.5" font-weight="700" fill="#f2f6f8" text-anchor="middle">다가오는 일정</text>
+<text x="449" y="37.5" font-size="13.5" font-weight="500" fill="#d5dfe5" text-anchor="middle">데일리 체크</text>
+<rect x="700" y="17.5" width="57" height="30.5" rx="8" fill="#161e35" stroke="#454b5d" stroke-width="1"/>
+<text x="728.5" y="37.5" font-size="13.5" font-weight="600" fill="#f2f6f8" text-anchor="middle">로그인</text>
+<rect x="764" y="16" width="145" height="34" rx="17" fill="#262e43"/>
+<path d="M778.5,21 h7 M780,21 v4.5 l-2.5,2.5 h9 l-2.5,-2.5 v-4.5 M782,28 v5.5" fill="none" stroke="#d5dfe5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="782" y="44" font-size="9" font-weight="500" fill="#d5dfe5" text-anchor="middle" opacity="0.85">고정</text>
+<path d="M825.5,27.5 A5,5 0 1 1 823.7,23.3 M824.1,20 v3.6 h-3.6" fill="none" stroke="#d5dfe5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="820.5" y="44" font-size="9" font-weight="500" fill="#d5dfe5" text-anchor="middle" opacity="0.85">새로고침</text>
+<path d="M853,24 h12 M853,30 h12" fill="none" stroke="#d5dfe5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="861.5" cy="24" r="1.9" fill="#262e43" stroke="#d5dfe5" stroke-width="1.4"/>
+<circle cx="856.5" cy="30" r="1.9" fill="#262e43" stroke="#d5dfe5" stroke-width="1.4"/>
+<text x="859" y="44" font-size="9" font-weight="500" fill="#d5dfe5" text-anchor="middle" opacity="0.85">보기</text>
+<circle cx="891" cy="27" r="2.4" fill="none" stroke="#d5dfe5" stroke-width="1.4"/>
+<path d="M891.00,31.40 L891.00,33.40 M895.40,27.00 L897.40,27.00 M891.00,22.60 L891.00,20.60 M886.60,27.00 L884.60,27.00 M894.11,30.11 L895.52,31.52 M887.89,30.11 L886.48,31.52 M894.11,23.89 L895.52,22.48 M887.89,23.89 L886.48,22.48 " fill="none" stroke="#d5dfe5" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="891" y="44" font-size="9" font-weight="500" fill="#d5dfe5" text-anchor="middle" opacity="0.85">설정</text>
+<path d="M925.5,22 L935.5,32 M935.5,22 L925.5,32" fill="none" stroke="#d5dfe5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="930.5" y="44" font-size="9" font-weight="500" fill="#d5dfe5" text-anchor="middle" opacity="0.85">닫기</text>
+<rect x="12.5" y="64" width="685" height="30" rx="10" fill="#343b4f"/>
+<text x="21.5" y="83.5" font-size="12" font-weight="600" fill="#f2f6f8">로컬 폴더에 저장 중</text>
+<text x="20" y="123.5" font-size="12" font-weight="800" fill="#f2f6f8">D-day</text>
+<rect x="72" y="105" width="112" height="29" rx="14.5" fill="#1d2a33" stroke="#454b5d" stroke-width="1"/>
+<rect x="77" y="109.5" width="42" height="20" rx="10" fill="#13cdb4"/>
+<text x="98" y="123.5" font-size="11" font-weight="800" fill="#06231f" text-anchor="middle">D-19</text>
+<text x="126" y="123.5" font-size="12" font-weight="600" fill="#f2f6f8">겨울 여행</text>
+<rect x="13" y="145.5" width="683.5" height="125.5" rx="14" fill="#132d3f" stroke="#13cdb4" stroke-width="1.5"/>
+<text x="24.5" y="175" font-size="24" font-weight="800" fill="#93b8ff">5</text>
+<text x="24.5" y="191" font-size="12" font-weight="600" fill="#93b8ff">토요일</text>
+<rect x="24" y="199.3" width="33" height="13" rx="6.5" fill="#13cdb4"/>
+<text x="40.5" y="209.3" font-size="10" font-weight="700" fill="#06231f" text-anchor="middle">오늘</text>
+<circle cx="106.5" cy="171" r="9.5" fill="none" stroke="#9aa3ad" stroke-width="1.8"/>
+<text x="123.5" y="176" font-size="14" fill="#f2f6f8">장보기</text>
+<rect x="536" y="161.5" width="49.5" height="19" rx="9.5" fill="#42495b"/>
+<text x="560.75" y="175.3" font-size="12" fill="#d5dfe5" text-anchor="middle">11:00</text>
+<circle cx="106.5" cy="207" r="9.5" fill="none" stroke="#9aa3ad" stroke-width="1.8"/>
+<text x="123.5" y="212" font-size="14" fill="#f2f6f8">생일 파티</text>
+<rect x="536" y="197.5" width="49.5" height="19" rx="9.5" fill="#42495b"/>
+<text x="560.75" y="211.3" font-size="12" fill="#d5dfe5" text-anchor="middle">19:00</text>
+<circle cx="106.5" cy="243" r="10" fill="#9aa3ad"/>
+<text x="123.5" y="248" font-size="14" fill="#d5dfe5" opacity="0.7">운동 30분</text>
+<path d="M123.5,243 h55.5" fill="none" stroke="#d5dfe5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"/>
+<rect x="536" y="233.5" width="49.5" height="19" rx="9.5" fill="#42495b"/>
+<text x="560.75" y="247.3" font-size="12" fill="#d5dfe5" text-anchor="middle">21:00</text>
+<text x="39.5" y="313" font-size="24" font-weight="800" fill="#f2f6f8" text-anchor="middle">8</text>
+<text x="39.5" y="325.5" font-size="12" font-weight="600" fill="#d5dfe5" text-anchor="middle">화요일</text>
+<circle cx="106.5" cy="306" r="9.5" fill="none" stroke="#9aa3ad" stroke-width="1.8"/>
+<text x="123.5" y="311" font-size="14" fill="#f2f6f8">보고서 초안</text>
+<rect x="536" y="296.5" width="49.5" height="19" rx="9.5" fill="#42495b"/>
+<text x="560.75" y="310.3" font-size="12" fill="#d5dfe5" text-anchor="middle">10:00</text>
+<text x="39.5" y="381" font-size="24" font-weight="800" fill="#f2f6f8" text-anchor="middle">10</text>
+<text x="39.5" y="393.5" font-size="12" font-weight="600" fill="#d5dfe5" text-anchor="middle">목요일</text>
+<circle cx="106.5" cy="374" r="9.5" fill="none" stroke="#9aa3ad" stroke-width="1.8"/>
+<text x="123.5" y="379" font-size="14" fill="#f2f6f8">치과 예약</text>
+<rect x="536" y="364.5" width="49.5" height="19" rx="9.5" fill="#42495b"/>
+<text x="560.75" y="378.3" font-size="12" fill="#d5dfe5" text-anchor="middle">15:30</text>
+<text x="39.5" y="448.5" font-size="24" font-weight="800" fill="#93b8ff" text-anchor="middle">12</text>
+<text x="39.5" y="461" font-size="12" font-weight="600" fill="#93b8ff" text-anchor="middle">토요일</text>
+<circle cx="106.5" cy="441.5" r="9.5" fill="none" stroke="#9aa3ad" stroke-width="1.8"/>
+<text x="123.5" y="446.5" font-size="14" fill="#f2f6f8">책 반납</text>
+<rect x="536" y="432" width="49.5" height="19" rx="9.5" fill="#42495b"/>
+<text x="560.75" y="445.8" font-size="12" fill="#d5dfe5" text-anchor="middle">18:00</text>
+<text x="39.5" y="516" font-size="24" font-weight="800" fill="#ff9486" text-anchor="middle">13</text>
+<text x="39.5" y="528.5" font-size="12" font-weight="600" fill="#ff9486" text-anchor="middle">일요일</text>
+<circle cx="106.5" cy="509" r="9.5" fill="none" stroke="#9aa3ad" stroke-width="1.8"/>
+<text x="123.5" y="514" font-size="14" fill="#f2f6f8">가족 모임</text>
+<rect x="536" y="499.5" width="49.5" height="19" rx="9.5" fill="#42495b"/>
+<text x="560.75" y="513.3" font-size="12" fill="#d5dfe5" text-anchor="middle">13:00</text>
+<text x="39.5" y="583" font-size="24" font-weight="800" fill="#f2f6f8" text-anchor="middle">17</text>
+<text x="39.5" y="595.5" font-size="12" font-weight="600" fill="#d5dfe5" text-anchor="middle">목요일</text>
+<circle cx="106.5" cy="576" r="9.5" fill="none" stroke="#9aa3ad" stroke-width="1.8"/>
+<text x="123.5" y="581" font-size="14" fill="#f2f6f8">선물 주문</text>
+<rect x="536" y="566.5" width="49.5" height="19" rx="9.5" fill="#42495b"/>
+<text x="560.75" y="580.3" font-size="12" fill="#d5dfe5" text-anchor="middle">20:00</text>
+<text x="39.5" y="650.5" font-size="24" font-weight="800" fill="#93b8ff" text-anchor="middle">19</text>
+<text x="39.5" y="663" font-size="12" font-weight="600" fill="#93b8ff" text-anchor="middle">토요일</text>
+<circle cx="106.5" cy="643.5" r="9.5" fill="none" stroke="#9aa3ad" stroke-width="1.8"/>
+<text x="123.5" y="648.5" font-size="14" fill="#f2f6f8">송년회</text>
+<rect x="536" y="634" width="49.5" height="19" rx="9.5" fill="#42495b"/>
+<text x="560.75" y="647.8" font-size="12" fill="#d5dfe5" text-anchor="middle">18:30</text>
+<rect x="712" y="64" width="235.5" height="160" rx="16" fill="#262e43"/>
+<text x="727.5" y="91" font-size="14" font-weight="700" fill="#f2f6f8">오늘</text>
+<text x="760" y="91" font-size="12" font-weight="600" fill="#d5dfe5">3개</text>
+<circle cx="736.5" cy="122" r="9.5" fill="none" stroke="#9aa3ad" stroke-width="1.8"/>
+<text x="753" y="127" font-size="14" fill="#f2f6f8">장보기</text>
+<rect x="883" y="112.5" width="49.5" height="19" rx="9.5" fill="#42495b"/>
+<text x="907.75" y="126.3" font-size="12" fill="#d5dfe5" text-anchor="middle">11:00</text>
+<circle cx="736.5" cy="157.5" r="9.5" fill="none" stroke="#9aa3ad" stroke-width="1.8"/>
+<text x="753" y="162.5" font-size="14" fill="#f2f6f8">생일 파티</text>
+<rect x="883" y="148" width="49.5" height="19" rx="9.5" fill="#42495b"/>
+<text x="907.75" y="161.8" font-size="12" fill="#d5dfe5" text-anchor="middle">19:00</text>
+<circle cx="736.5" cy="193.5" r="10" fill="#9aa3ad"/>
+<text x="753" y="198.5" font-size="14" fill="#d5dfe5" opacity="0.7">운동 30분</text>
+<path d="M753,193.5 h55.5" fill="none" stroke="#d5dfe5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"/>
+<rect x="883" y="184" width="49.5" height="19" rx="9.5" fill="#42495b"/>
+<text x="907.75" y="197.8" font-size="12" fill="#d5dfe5" text-anchor="middle">21:00</text>
+<rect x="712" y="238.5" width="235.5" height="190" rx="16" fill="#262e43"/>
+<text x="727.5" y="264.5" font-size="14" font-weight="700" fill="#f2f6f8">메모</text>
+<text x="760" y="264.5" font-size="12" font-weight="600" fill="#d5dfe5">2개</text>
+<rect x="724.5" y="278" width="211" height="40" rx="12" fill="#514f35"/>
+<text x="736" y="303" font-size="14" fill="#f2f6f8">여행 짐 목록 만들기</text>
+<rect x="724.5" y="327" width="211" height="40" rx="12" fill="#514f35"/>
+<text x="736" y="352" font-size="14" fill="#f2f6f8">새해 목표 적어두기</text>
+<rect x="724.5" y="382.5" width="158.5" height="34" rx="10" fill="#1d2a33" stroke="#454b5d" stroke-width="1"/>
+<text x="734.5" y="404.5" font-size="13.5" fill="#8b95a3">새 메모 — 쓰고 Enter</text>
+<rect x="891" y="382.5" width="44.5" height="34" rx="10" fill="#13cdb4"/>
+<text x="913.25" y="404.5" font-size="14" font-weight="600" fill="#06231f" text-anchor="middle">추가</text>
+</g>
+<rect x="0.5" y="0.5" width="959" height="659" rx="14" fill="none" stroke="rgba(255,255,255,0.22)"/>
+</svg>
