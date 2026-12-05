@@ -1,11 +1,7 @@
-<p align="center">
-  <img src="assets/logo.svg" width="180" alt="jtodo 달력 아이콘">
-</p>
-
 <h1 align="center">jtodo 달력</h1>
 
 <p align="center">
-  <em>책상 위에 두는 달력. 평소엔 조용히, 필요할 때만 깨워서.</em>
+  <img src="assets/hero.svg" width="880" alt="책상 위에 두는 달력. 평소엔 조용히, 필요할 때만 깨워서. Mac · Windows, 로그인 없이 바로 시작, 할 일 · 약속 · 메모">
 </p>
 
 <p align="center">
@@ -17,10 +13,6 @@
 <p align="center">
   <a href="https://github.com/Choe-Ji-Hwan/jtodo-releases/releases/download/desktop-latest/JtodoCalendar.pkg"><img src="https://img.shields.io/badge/Mac%EC%9A%A9%20%EB%B0%9B%EA%B8%B0-.pkg-111111?style=for-the-badge&logo=apple&logoColor=white" alt="Mac용 받기"></a>
   <a href="https://github.com/Choe-Ji-Hwan/jtodo-releases/releases/download/desktop-latest/JtodoCalendar.exe"><img src="https://img.shields.io/badge/Windows%EC%9A%A9%20%EB%B0%9B%EA%B8%B0-.exe-111111?style=for-the-badge" alt="Windows용 받기"></a>
-</p>
-
-<p align="center">
-  <img src="assets/calendar-light.svg" width="880" alt="jtodo 달력의 월간 화면: 일정, D-day, 오늘 할 일, 메모">
 </p>
 
 <p align="center">
@@ -127,6 +119,12 @@
 - 달 중간에 만든 항목도 그 달의 지난 날짜가 모두 계산에 들어가서, 처음에는 달성률이 낮게 보일 수 있습니다.
 
 ## 화면 둘러보기
+
+### 월간 달력
+
+<p align="center">
+  <img src="assets/calendar-light.svg" width="880" alt="jtodo 달력의 월간 화면: 일정, D-day, 오늘 할 일, 메모">
+</p>
 
 ### 다가오는 일정
 
