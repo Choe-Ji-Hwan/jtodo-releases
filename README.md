@@ -20,6 +20,10 @@
 </p>
 
 <p align="center">
+  <img src="assets/calendar-light.png" width="880" alt="jtodo 달력의 월간 화면: 일정, D-day, 오늘 할 일, 메모">
+</p>
+
+<p align="center">
   <strong>할 일 · 약속 · 메모가 한 화면에.</strong><br>
   <strong>로그인 없이 바로 시작.</strong><br>
   <sub><a href="#설치-방법">설치 방법</a> &middot; <a href="#처음-사용하기">처음 사용하기</a> &middot; <a href="#주요-기능">주요 기능</a> &middot; <a href="https://jtodo-gray.vercel.app/install">설치 페이지</a></sub>
@@ -69,6 +73,16 @@
 - **함께 보기** — 설정에서 **공유 링크 복사** 후 상대가 앱에 붙여넣어 수락하면, 서로의 일정을 켜고 끌 수 있습니다. (보기 전용)
 - **Google 캘린더에 반영** — 버튼을 누르면 내 일정을 Google 캘린더에 한 번 넣습니다. (양방향 동기화 아님)
 - 시간은 **한국 시간(KST)** 기준입니다.
+
+## 어두운 테마
+
+설정에서 배경색, 투명도, 글자 크기를 바꿀 수 있습니다.
+
+<p align="center">
+  <img src="assets/calendar-dark.png" width="880" alt="어두운 배경의 jtodo 달력">
+</p>
+
+<p align="center"><sub>화면은 Windows 버전이며, 일정은 예시입니다.</sub></p>
 
 ## 이전 버전
 
