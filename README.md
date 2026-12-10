@@ -8,7 +8,8 @@
 </p>
 
 <p align="center">
-  <sub>Mac은 Apple Silicon · Intel 모두, Windows는 64비트</sub>
+  <sub>Mac은 Apple Silicon · Intel 모두, Windows는 64비트</sub><br>
+  <b>📱 모바일 (iOS · Android / AOS)</b>: <a href="https://jtodo-gray.vercel.app/app">웹앱 바로 열기 (jtodo-gray.vercel.app/app)</a> — 무료 · 홈 화면에 추가해 앱처럼 사용
 </p>
 
 <p align="center">
@@ -45,7 +46,7 @@
 | 메모 | 날짜 없는 메모와 일정별 메모 | |
 | 공휴일 | 표시를 켜고 나라 선택 | |
 | 꾸미기 | 배경색, 투명도, 글자 크기, 칸에 표시(시각만 / 시각과 D-day / 제목만) | |
-| 클라우드 동기화 | 같은 계정의 Mac과 Windows에서 같은 일정 | 필요 |
+| 클라우드 동기화 | 같은 계정의 Mac · Windows · iOS · Android 동시 로그인 및 동기화 | 필요 |
 | 반복 일정 | 매주 · 매월 (로컬에서도 가능) | |
 | 카테고리 | 색으로 나누고 골라 보기. 나중에 색을 바꿀 수 있음 (로컬에서도 가능) | |
 | 데일리 체크 | 매일 하는 일 체크 · 홈에서도 이번 주 잔디 | 필요 |
@@ -100,6 +101,18 @@
 1. `JtodoCalendar.exe`를 받아 원하는 폴더에 둡니다.
 2. 더블클릭하면 설치 과정 없이 바로 실행됩니다.
 3. “Windows의 PC 보호” 창이 뜨면 **추가 정보 → 실행**을 누릅니다.
+
+</details>
+
+<details open>
+<summary><b>모바일 (iOS · Android / AOS)</b></summary>
+
+별도 앱스토어 설치나 유료 서명 없이 스마트폰에서 바로 앱처럼 쓸 수 있는 **모바일 웹앱(PWA)** 을 제공합니다. (스마트폰 전용)
+
+- **iOS (iPhone · Safari)**: [jtodo-gray.vercel.app/app](https://jtodo-gray.vercel.app/app) 접속 → 하단 **공유(□↑) → 홈 화면에 추가** → **추가**
+- **Android / AOS (Chrome · 삼성 인터넷)**: [jtodo-gray.vercel.app/app](https://jtodo-gray.vercel.app/app) 접속 → 우측 하단 **앱 아이콘 추가** 또는 우측 상단 **⋮ 메뉴 → 앱 설치**
+
+홈 화면 아이콘으로 열면 브라우저 주소창 없이 전체 화면 앱으로 실행되며, 같은 계정으로 Mac · Windows와 동시 로그인·동기화됩니다.
 
 </details>
 
