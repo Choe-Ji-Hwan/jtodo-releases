@@ -131,10 +131,11 @@
 
 <br>
 
-## Windows 1.5.45
+## Windows 1.5.46
 
-[Windows 1.5.45 다운로드](https://github.com/Choe-Ji-Hwan/jtodo-releases/releases/download/win-v1.5.45/JtodoCalendar-1.5.45.exe)
+[Windows 1.5.46 다운로드](https://github.com/Choe-Ji-Hwan/jtodo-releases/releases/download/win-v1.5.46/JtodoCalendar-1.5.46.exe)
 
+- **달력 크기** — 창 아래쪽을 끌어 늘리면 날짜 칸이 4~6주에 맞춰 같은 높이로 커집니다. 칸에 들어가는 만큼 일정 제목을 보여 주고, 남은 개수는 날짜 옆에 **+숫자**로 표시합니다.
 - 날짜를 누르면 하루 일정이 열립니다. 내 일정의 제목을 한 번 누르면 수정 창이 열립니다. 긴 제목은 날짜 칸에 맞춰 줄여 표시하며 마우스를 올리면 전체 제목이 보입니다.
 - **데일리 체크** 탭 또는 달력의 데일리 체크 옆 **전체**로 들어갑니다. **보기** 메뉴는 위쪽 **닫기** 또는 `Esc`로 닫습니다.
 
